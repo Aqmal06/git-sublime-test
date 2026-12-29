@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 11</title>
+</head>
+<body>
+    <section class="header">
+        <div class="brand-logo">
+            <img class="images-1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZLcbRplJ4jNpxJ3ToucdF1sjG7NSc4_k7Sv_9bM-Q_DaM8WGJuWEGhmI&s=10">
+        </div>
+        <div class="navigation-menu">
+            <a>Home</a>
+            <a href="#about">About Us</a>
+            <a>Gallery</a>
+            <a>Contact Us</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-section">
+            <div class="text-section">
+                <h4>Trial from 7th untill 14th December.</h1>
+                <h1>MC Plus+ Online Tuition Free Trial</h1>
+                <p>
+                    Our tuition centre offers a one-week free trial for all new students who wish to experience our learning programmes before registering. During this period, students can explore our teaching methods, interact with our teachers and experience our supportive learning environment. This opportunity allows students and parents to evaluate the quality of our classes before making a commitment. Join us and take the first step towards better learning today!
+                </p>
+            </div>
+
+            <div class="image-section">
+                <img class="images-2" src="https://framerusercontent.com/images/XrPQRtlhxeHoMCo8H3mgYL54f4.jpeg">
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="gallery-section">
+            <h1>MC Plus+ Gallery</h1>
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/yZ4wpFwQzD0" 
+                    title="APA AJA YANG AKU MAKAN DI TOKYO SELAMA 5 HARI!? BANYAK YANG WAJIB COBA!!" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </iframe>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+
+<style>
+    html{
+        scroll-behavior: smooth;
+    }
+    .header{
+        display: flex;
+        justify-content: space-between;
+        background-color: #aa2ad5;
+        padding: 20px 80px 20px 20px;
+
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    .navigation-menu{
+        display: flex;
+        gap: 60px;
+    }
+    .navigation-menu a{
+        padding-top: 20px;
+        font-size: 18px;
+        text-decoration: none;
+        color: white;
+    }
+    .navigation-menu a:hover{
+        color: black;
+    }
+    .images-1{
+        max-width: 60px;
+        height: auto;
+        object-fit: cover;
+        flex: 1;
+        border-radius: 30px;
+    }
+    .about-section{
+        display: flex;
+        justify-content: space-between;
+        
+        padding: 50px;
+    }
+    .image-section{
+        
+        margin-left: 20px;
+    }
+    .text-section{
+       text-align: justify;
+       flex: 1;
+    }
+    .text-section p{
+        gap: 20px;
+    }
+    .images-2{
+        max-width: 500px;
+        height: auto;
+        object-fit: cover;
+        border-radius: 10px;
+        flex: 1;
+    }
+    .gallery-section{
+        background-color: lightblue;
+    }
+    .gallery-section h1{
+        display: flex;
+        justify-content: center;
+    }
+    .video-container{
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .video-container iframe {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border: none;
+        display: block;   /* Removes extra whitespace below the iframe */
+    }
+</style>

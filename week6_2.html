@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Object Fit</title>
+
+    <style>
+        .gallery{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .kad{
+            width: 220px;
+            padding: 12px;
+            border-radius: 10px;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            background-color: grey;
+        }
+        .kad img{
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        .fill img{
+            object-fit: fill;
+        }
+        .contain img{
+            object-fit: contain;
+        }
+    </style>
+
+    <body>
+        <div>
+            <h1>Top Places to visit in Malaysia</h1>
+
+            <p>
+                From beaches to lounge on, rainforests to trek (and sweat!) through, exotic wildlife to seek out, unbeatable cuisine, deep-seated traditions, and rich cultural history, I loved that Malaysia had it all! From my three months travelling around this intriguing country, here are the places that left the biggest impression on me…
+            </p>
+        </div>
+
+        <div class="gallery">      
+            <div class="kad fill">
+                <img src="https://travelnation.co.uk/sites/default/files/styles/maximum_width/public/bornoe_sabah_marine_park.jpg?itok=OU2G1fLu">
+                <p>Borneo, Sabah</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://images.lifestyleasia.com/wp-content/uploads/sites/5/2022/10/27213737/manish-tulaskar-85k0aAs1a94-unsplash-1-1349x900.jpg">
+                <p>Langkawi</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://tripunpacked.com/wp-content/uploads/2026/08/perhentian-islands-malaysia.webp">
+                <p>Perhentian Island</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://res.klook.com/image/upload/w_750,h_469,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/9f8f6c45-Explore-Georgetown.jpg">
+                <p>Georgetown</p>
+            </div> 
+
+            <div class="kad">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUW4RVqLrXiBc_VO5xrn2U4iqNnFnxEPzlQNvxw9lZLt6uHBdCw9KSX1sB&s=10">
+                <p>Penang</p>
+            </div> 
+
+            <div class="kad">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/90/c9/fb/photo4jpg.jpg?w=1400&h=-1&s=1">
+                <p>Kota Kinabalu</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://corsivacdncontent.blob.core.windows.net/payabeach/Snorkeling.jpg">
+                <p>Tioman Island</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ18cNyia9k-ja_bmDgmSvHAJrp1_UaKo0ScxhUNmTAmPqjJBcAmnAwXR8&s=10">
+                <p>Pangkor Island</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/90/c9/fb/photo4jpg.jpg?w=1400&h=-1&s=1">
+                <p>Malacca</p>
+            </div>
+
+            <div class="kad">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7e/9a/72/drone-view-of-the-lakehouse.jpg?w=900&h=500&s=1">
+                <p>Cameron Highlands</p>
+            </div>
+        </div>
+    </body>
+</head>
+</html>

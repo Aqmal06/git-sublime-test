@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grid Layout</title>
+
+    <style>
+        h1{
+            text-align: center;
+            background-color: red;
+            color: white;
+        }
+        p{
+            text-align: justify;
+        }
+        .images-1{
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+        }
+        .card-container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .card{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid;
+            box-shadow: 0 2px 5px #00000020;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+        }
+        .collection-title{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="heading">
+        <h1>SUPREME</h1>
+        <p>
+            In April 1994, Supreme opened its doors on Lafayette Street in downtown Manhattan and became the home of New York City skate culture. At its core was a group of neighborhood kids, New York skaters, and local artists who became the store’s staff, crew, and customers.
+        </p>
+        <p>
+            Supreme grew to embody downtown culture, and play an integral part in its constant regeneration. Skaters, punks, hip-hop heads — the young counter culture at large — all gravitated toward Supreme.
+        </p>
+        <p>
+            While it developed into a downtown institution, Supreme established itself as a brand known for its quality, style, and authenticity.
+        </p>
+        <p>
+            Over 30 years, Supreme has expanded from its New York City origins into a global community; working with generations of artists, photographers, designers, musicians, filmmakers, and writers who defied conventions and contributed to its unique identity and attitude.        
+        </p>
+    </div>
+
+    <h2 class="collection-title">JACKET'S COLLECTION</h2>
+    <div class="card-container">
+        <div class="card">
+            <img class="images-1" src="J7_FW26_GoreTexN2BJacket_Red03_720x.jpg">
+        </div>
+
+        <div class="card">
+            <img class="images-1" src="J7_FW26_GoreTexN2BJacket_PredatorCamo04_720x.jpg">
+        </div>
+
+        <div class="card">
+            <img class="images-1" src="J7_FW26_GoreTexN2BJacket_Black04_720x.jpg">
+        </div>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <img class="images-1" src="J104_FW26_CoachesJacket_WoodlandCamo03_720x.jpg">
+        </div>
+
+        <div class="card">
+            <img class="images-1" src="J104_FW26_CoachesJacket_Burgundy03_720x.jpg">
+        </div>
+
+        <div class="card">
+            <img class="images-1" src="J104_FW26_CoachesJacket_Navy03_720x.jpg">
+        </div>
+    </div>
+</body>
+</html>
